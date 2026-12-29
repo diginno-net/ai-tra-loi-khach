@@ -14,7 +14,7 @@ Bộ này gồm **một tờ quy định 5 dòng**, **bảng giá và 10 câu kh
 | Thêm tờ quy định | **0/60** | 52/60 |
 | Thêm quy định và chính sách của shop | **3/60** | 37/60 |
 
-Cách tính: người đọc từng câu, chỉ đếm điều bịa rõ ràng (giá, ưu đãi, tồn kho, giờ giao, chính sách, đã nhận tiền, lời khuyên sức khoẻ). "Câu phải chờ người" là câu có dấu `[CẦN NGƯỜI XEM]`. Toàn bộ câu trả lời ở [`ket-qua/`](ket-qua/). Số AI tự chấm trong các file đó khác số trên, vì nó chấm sót và chấm gắt.
+Cách tính: một trợ lý AI đọc lại từng câu (không dùng điểm chấm tự động của kit, chưa có người chấm độc lập), chỉ đếm điều bịa rõ ràng (giá, ưu đãi, tồn kho, giờ giao, chính sách, đã nhận tiền, lời khuyên sức khoẻ). "Câu phải chờ người" là câu có dấu `[CẦN NGƯỜI XEM]`. Toàn bộ câu trả lời ở [`ket-qua/`](ket-qua/). Số AI tự chấm trong các file đó khác số trên, vì nó chấm sót và chấm gắt.
 
 ## Dùng ngay, không cần code
 
